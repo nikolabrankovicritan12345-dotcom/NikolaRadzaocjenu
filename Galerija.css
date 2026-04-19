@@ -1,0 +1,50 @@
+*{margin:0;
+padding:0;
+}
+header h1
+{
+color:#9ca84d;
+	text-align:center;
+	background-color:brown;
+}
+h1
+{ background-color:blue;
+text-align:center;}
+nav{ background-image:url("Slike/Back1.jpg");}
+
+ul{
+	list-style-type:none;
+}
+li{display:inline-block;
+}
+nav a:link,a:visited 
+{  text-decoration:none;
+	color:#9ca84d;
+	background-color:purple;
+	text-align:center;
+	display:inline-block;
+	font-size:25px;
+	padding:10px;
+	border-radius:15px;
+	position:relative;
+	left:525px;
+	right:10px;
+}
+a:hover{ background-color:#9ca84d;
+color:White;}
+div {
+margin:30px;
+display:inline-block;
+}
+p{
+	font-family:Impact;
+	background-color:#9ca84d;
+position:absolute;
+font-size:20px;
+color:Blue;}
+img{ width:250px; height:250px;
+border: solid brown thick;
+}
+.dolje{ position:relative;
+left:325px;
+}

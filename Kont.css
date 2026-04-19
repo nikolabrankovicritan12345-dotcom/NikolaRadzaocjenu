@@ -1,0 +1,57 @@
+*{margin:0;
+padding:0;
+}
+header h1
+{
+color:#9ca84d;
+	text-align:center;
+	background-color:brown;
+}
+h1
+{ background-color:blue;
+text-align:center;}
+nav{ background-image:url("Slike/Back1.jpg");}
+
+ul{
+	list-style-type:none;
+}
+li{display:inline-block;
+}
+nav a:link,a:visited 
+{  text-decoration:none;
+	color:#9ca84d;
+	background-color:purple;
+	text-align:center;
+	display:inline-block;
+	font-size:25px;
+	padding:10px;
+	border-radius:15px;
+	position:relative;
+	left:525px;
+	right:10px;
+}
+a:hover{ background-color:#9ca84d;
+color:White;}
+article p {background-color:Brown;
+text-align:center;
+font-size:18px;
+color:#9ca84d;
+}
+body{background-color:Black;
+}
+p { font-size:30px;
+color:white;
+}
+form{color:White;
+width 200px;
+box-sizing:border-box;}
+}
+input[type=text],button,select{ height:40px;
+padding:7px 8px; display:block;}
+textarea
+{height:70px; padding:7px 8px; display:block;}
+input[type=text],button,select,textarea
+{ border:5px solid Blue;
+border-radius:10px;
+overflow:auto
+}

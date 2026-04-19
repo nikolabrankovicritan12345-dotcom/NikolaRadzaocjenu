@@ -1,0 +1,86 @@
+*{margin:0;
+padding:0;
+}
+header h1
+{
+color:#9ca84d;
+	text-align:center;
+	background-color:brown;
+}
+h1
+{ background-color:blue;
+text-align:center;}
+nav{ background-image:url("Slike/Back1.jpg");}
+
+ul{
+	list-style-type:none;
+}
+li{display:inline-block;
+}
+nav a:link,a:visited 
+{  text-decoration:none;
+	color:#9ca84d;
+	background-color:purple;
+	text-align:center;
+	display:inline-block;
+	font-size:25px;
+	padding:10px;
+	border-radius:15px;
+	position:relative;
+	left:525px;
+	right:10px;
+}
+a:hover{ background-color:#9ca84d;
+color:White;}
+article p {background-color:Brown;
+text-align:center;
+font-size:18px;
+color:#9ca84d;
+}
+.Imagew{  background-image:url("Slike/wflag.jpg");
+ background-repeat:repeat-x round;}
+.Imagef{  background-image:url("Slike/fflag.jpg");
+ background-repeat:repeat-x round;}
+ .Images{  background-image:url("Slike/sflag.jpg");
+ background-repeat:repeat-x round;}
+ .Imageb{ background-image:url("Slike/bbflag.jpg");
+ background-repeat:repeat-x round;}
+ .Imager{  background-image:url("Slike/bflag.jpg");
+ background-repeat:repeat-x round;}
+.Image img{ 
+width:250px; height:240pxx;
+position:relative;
+left:550px;
+border:black solid thick; }
+video{height:300px; width:300px; display:inline;
+position:relative; 
+left:570px;
+background-color:black;}
+div p{text-align:center;}
+h2{ text-align:center;
+background-color:#706100;
+color:black;
+}
+.vidi{bacground-color:black;}
+.vidi p{background-color:black;
+color:white;}
+.Kraj{
+	background-color:purple;
+	color:#9ca84d;
+	list-style-type:sqaure;
+	font-size:20px;
+	margin:15px;
+	padding:10px;
+}
+source{background-color:black;}
+.Eff{font-size:20px;
+background-color:Black;
+color:White;
+margin:5px;
+}
+.Eff img{ position:relative;
+ left:525px;
+ width:250px;
+ height:275px;}
+
+

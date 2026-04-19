@@ -1,0 +1,48 @@
+*{margin:0;
+padding:0;
+}
+header
+{
+color:#9ca84d;
+	text-align:center;
+}
+h1{ background-color:brown;}
+nav{ background-image:url("Slike/Back1.jpg");}
+
+ul{
+	list-style-type:none;
+}
+li{display:inline-block;
+}
+nav a:link,a:visited 
+{  text-decoration:none;
+	color:#9ca84d;
+	background-color:purple;
+	text-align:center;
+	display:inline-block;
+	font-size:25px;
+	padding:10px;
+	border-radius:15px;
+	position:relative;
+	left:525px;
+	right:10px;
+}
+a:hover{ background-color:#9ca84d;
+color:White;}
+p
+{ font-size:45px;
+	color:Blue;
+	background-image:url("Slike/back.jpg");
+	position:relative;
+	margin:20px;
+	padding:25px;
+	height:500px;
+	width:1250px;
+	text-align:center;
+	border-radius:10px;
+	border-color:purple;
+	border-style:dotted;
+	border-width:15px;
+}
+	
+	
